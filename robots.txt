@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kizilkurt10.github.io/fmes-elektronik/sitemap.xml
